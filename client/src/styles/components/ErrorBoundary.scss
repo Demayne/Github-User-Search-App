@@ -1,0 +1,34 @@
+/* client/src/components/ErrorBoundary/ErrorBoundary.scss */
+@import '../variables';
+
+
+.error-boundary-container {
+  text-align: center;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: var(--surface-color);
+  border-radius: 8px;
+  box-shadow: 0 4px 15px var(--shadow-color);
+  max-width: 600px;
+  color: var(--text-color);
+
+  h1 {
+    color: var(--error-color);
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  details {
+    text-align: left; /* Keep text alignment */
+    background-color: var(--surface-color-darker); // Use the new darker surface variable
+    padding: 15px;
+    border-radius: 5px;
+    color: var(--text-secondary);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,48 @@
+@import './variables';
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(ellipse at top, var(--bg-tertiary) 0%, var(--bg-primary) 50%);
+  position: relative;
+  
+  &::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 300px;
+    background: linear-gradient(180deg, rgba(88, 166, 255, 0.05) 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 0;
+  }
+}
+
+.app-content {
+  flex: 1;
+  padding: var(--spacing-xl) var(--spacing-md);
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  animation: fadeIn var(--transition-base);
+  position: relative;
+  z-index: var(--z-base);
+
+  @media (max-width: 768px) {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+}
+
+/* GitHub watermark for empty states */
+.github-watermark {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  opacity: 0.03;
+  font-size: 200px;
+  pointer-events: none;
+  z-index: 0;
+  color: var(--text-primary);
+}

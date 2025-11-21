@@ -1,0 +1,41 @@
+@import '../variables';
+
+.user-details-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  animation: fadeIn var(--transition-base);
+
+  .page-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: var(--spacing-xl);
+    align-items: start;
+
+    .left-column {
+      position: sticky;
+      top: calc(70px + var(--spacing-lg));
+      animation: slideInFromLeft 0.4s ease-out;
+    }
+
+    .right-column {
+      animation: fadeIn 0.4s ease-out 0.2s both;
+      min-height: 400px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .page-layout {
+      grid-template-columns: 1fr;
+      gap: var(--spacing-lg);
+
+      .left-column {
+        position: static;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+}

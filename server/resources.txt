@@ -1,0 +1,154 @@
+SERVER-SIDE RESOURCES
+=====================
+
+Node.js & Core Modules
+----------------------
+- Node.js Official Documentation: https://nodejs.org/docs/latest/api/
+- Node.js HTTP Module: https://nodejs.org/docs/latest/api/http.html
+- Node.js Path Module: https://nodejs.org/docs/latest/api/path.html
+- Node.js File System (fs): https://nodejs.org/docs/latest/api/fs.html
+- Node.js Environment Variables: https://nodejs.org/docs/latest/api/process.html#process_process_env
+- Node.js Best Practices: https://github.com/goldbergyoni/nodebestpractices
+
+Express.js Framework
+--------------------
+- Express.js Documentation: https://expressjs.com/
+- Express Routing: https://expressjs.com/en/guide/routing.html
+- Express Middleware: https://expressjs.com/en/guide/using-middleware.html
+- Express Error Handling: https://expressjs.com/en/guide/error-handling.html
+- Express Request Object: https://expressjs.com/en/api.html#req
+- Express Response Object: https://expressjs.com/en/api.html#res
+- Express Router: https://expressjs.com/en/guide/routing.html#express-router
+- Express app.use(): https://expressjs.com/en/api.html#app.use
+- Express app.get/post/put/delete: https://expressjs.com/en/api.html#app.METHOD
+- W3Schools Node.js Tutorial: https://www.w3schools.com/nodejs/
+
+Security & CORS
+---------------
+- Helmet.js Documentation: https://helmetjs.github.io/
+- Helmet Security Headers: https://helmetjs.github.io/#reference
+- CORS Package: https://www.npmjs.com/package/cors
+- CORS Middleware Usage: https://expressjs.com/en/resources/middleware/cors.html
+- OWASP Security Guidelines: https://owasp.org/www-project-top-ten/
+- Content Security Policy: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP
+
+HTTP Requests & API Proxy
+--------------------------
+- Axios Documentation: https://axios-http.com/docs/intro
+- Axios Instance: https://axios-http.com/docs/instance
+- Axios Interceptors: https://axios-http.com/docs/interceptors
+- Axios Error Handling: https://axios-http.com/docs/handling_errors
+- Axios Request Config: https://axios-http.com/docs/req_config
+- HTTP Status Codes: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+- RESTful API Design: https://restfulapi.net/
+
+GitHub API Integration
+----------------------
+- GitHub REST API Documentation: https://docs.github.com/en/rest
+- GitHub API Authentication: https://docs.github.com/en/rest/overview/authenticating-to-the-rest-api
+- GitHub Users API: https://docs.github.com/en/rest/users/users
+- GitHub Repositories API: https://docs.github.com/en/rest/repos/repos
+- GitHub Commits API: https://docs.github.com/en/rest/commits/commits
+- GitHub Search API: https://docs.github.com/en/rest/search
+- GitHub Rate Limiting: https://docs.github.com/en/rest/overview/resources-in-the-rest-api#rate-limiting
+- GitHub API Best Practices: https://docs.github.com/en/rest/guides/best-practices-for-integrators
+
+Rate Limiting
+-------------
+- express-rate-limit Package: https://www.npmjs.com/package/express-rate-limit
+- Rate Limiting Strategies: https://expressjs.com/en/advanced/best-practice-performance.html#use-rate-limiting
+- API Rate Limiting Best Practices: https://cloud.google.com/architecture/rate-limiting-strategies-techniques
+
+Logging & Monitoring
+--------------------
+- Morgan Logger: https://www.npmjs.com/package/morgan
+- Morgan Format Options: https://github.com/expressjs/morgan#predefined-formats
+- Console Logging (Node.js): https://nodejs.org/api/console.html
+- Winston Logger (Alternative): https://www.npmjs.com/package/winston
+
+Environment Configuration
+--------------------------
+- dotenv Package: https://www.npmjs.com/package/dotenv
+- Environment Variables Best Practices: https://12factor.net/config
+- Node.js process.env: https://nodejs.org/docs/latest/api/process.html#process_process_env
+
+Testing
+-------
+- Jest Documentation: https://jestjs.io/docs/getting-started
+- Supertest (HTTP Testing): https://www.npmjs.com/package/supertest
+- Supertest Documentation: https://github.com/ladjs/supertest#readme
+- Jest Expect Matchers: https://jestjs.io/docs/expect
+- Jest Mock Functions: https://jestjs.io/docs/mock-functions
+- Jest Setup/Teardown: https://jestjs.io/docs/setup-teardown
+- Testing Express Apps: https://www.albertgao.xyz/2017/05/24/how-to-test-expressjs-with-jest-and-supertest/
+
+Input Validation & Sanitization
+--------------------------------
+- Express Validator: https://express-validator.github.io/docs/
+- Input Validation Best Practices: https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
+- XSS Prevention: https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+- Regular Expressions (MDN): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
+- String Methods (trim, toLowerCase): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+
+JavaScript & ES6+
+-----------------
+- JavaScript Reference (MDN): https://developer.mozilla.org/en-US/docs/Web/JavaScript
+- Async/Await: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+- Promises: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+- Arrow Functions: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+- Destructuring: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
+- Template Literals: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+- Try/Catch Error Handling: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch
+- W3Schools JavaScript Tutorial: https://www.w3schools.com/js/
+
+Error Handling
+--------------
+- Express Error Handling: https://expressjs.com/en/guide/error-handling.html
+- HTTP Status Codes: https://httpstatuses.com/
+- Error Handling Best Practices: https://www.joyent.com/node-js/production/design/errors
+- Custom Error Classes: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error
+
+NPM & Package Management
+-------------------------
+- npm Documentation: https://docs.npmjs.com/
+- package.json Reference: https://docs.npmjs.com/cli/v9/configuring-npm/package-json
+- npm Scripts: https://docs.npmjs.com/cli/v9/using-npm/scripts
+- Semantic Versioning: https://semver.org/
+- npm Install: https://docs.npmjs.com/cli/v9/commands/npm-install
+
+API Design & Best Practices
+----------------------------
+- RESTful API Design: https://restfulapi.net/
+- REST API Tutorial: https://www.restapitutorial.com/
+- API Design Patterns: https://www.moesif.com/blog/technical/api-design/REST-API-Design-Best-Practices-for-Sub-and-Nested-Resources/
+- HTTP Methods (GET, POST, etc.): https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods
+- HTTP Headers: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
+
+Server Configuration
+--------------------
+- Express app.listen(): https://expressjs.com/en/api.html#app.listen
+- Port Configuration: https://nodejs.org/api/net.html#serverlistenport-host-backlog-callback
+- Express Production Best Practices: https://expressjs.com/en/advanced/best-practice-performance.html
+- Server Deployment: https://expressjs.com/en/advanced/pm.html
+
+Debugging & Development
+------------------------
+- Node.js Debugging Guide: https://nodejs.org/en/docs/guides/debugging-getting-started/
+- Chrome DevTools for Node.js: https://nodejs.org/en/docs/guides/debugging-getting-started/#inspector-clients
+- Console API: https://developer.mozilla.org/en-US/docs/Web/API/Console
+- Nodemon (Auto-restart): https://www.npmjs.com/package/nodemon
+
+Query Parameters & URL Parsing
+-------------------------------
+- Express Query Parameters: https://expressjs.com/en/api.html#req.query
+- URL Parameters: https://expressjs.com/en/api.html#req.params
+- URL Module (Node.js): https://nodejs.org/api/url.html
+- Query String Parsing: https://nodejs.org/api/querystring.html
+
+Additional Resources
+--------------------
+- Express.js Guide (MDN): https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs
+- Node.js Guide (W3Schools): https://www.w3schools.com/nodejs/
+- FreeCodeCamp Node.js Course: https://www.freecodecamp.org/learn/back-end-development-and-apis/
+- The Odin Project Node.js: https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs
+- API Security Best Practices: https://github.com/shieldfy/API-Security-Checklist

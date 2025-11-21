@@ -1,0 +1,123 @@
+CLIENT-SIDE RESOURCES
+=====================
+
+React Documentation & Guides
+-----------------------------
+- React Official Documentation: https://react.dev/
+- React Hooks Reference: https://react.dev/reference/react
+- React Component Lifecycle: https://react.dev/learn/lifecycle-of-reactive-effects
+- React Error Boundaries: https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary
+- React Testing Library: https://testing-library.com/docs/react-testing-library/intro/
+- Jest Testing Framework: https://jestjs.io/docs/getting-started
+
+React Router
+------------
+- React Router v6 Documentation: https://reactrouter.com/en/main
+- useParams Hook: https://reactrouter.com/en/main/hooks/use-params
+- Link Component: https://reactrouter.com/en/main/components/link
+- Route Configuration: https://reactrouter.com/en/main/route/route
+
+State Management & Hooks
+-------------------------
+- useState Hook: https://react.dev/reference/react/useState
+- useEffect Hook: https://react.dev/reference/react/useEffect
+- useContext Hook: https://react.dev/reference/react/useContext
+- React Context API: https://react.dev/learn/passing-data-deeply-with-context
+- Custom Hooks Best Practices: https://react.dev/learn/reusing-logic-with-custom-hooks
+
+HTTP Requests & API Integration
+--------------------------------
+- Axios Documentation: https://axios-http.com/docs/intro
+- Axios Interceptors: https://axios-http.com/docs/interceptors
+- Axios Error Handling: https://axios-http.com/docs/handling_errors
+- Fetch API (MDN): https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+- GitHub REST API v3: https://docs.github.com/en/rest
+- GitHub API Rate Limiting: https://docs.github.com/en/rest/overview/resources-in-the-rest-api#rate-limiting
+
+Styling & CSS
+--------------
+- SASS/SCSS Documentation: https://sass-lang.com/documentation/
+- CSS Variables (MDN): https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
+- CSS Flexbox Guide: https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+- CSS Grid Layout: https://css-tricks.com/snippets/css/complete-guide-grid/
+- CSS Transitions & Animations: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions
+- Responsive Design (MDN): https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design
+- CSS Media Queries: https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries
+- W3Schools CSS Reference: https://www.w3schools.com/css/
+
+Icons & UI Components
+----------------------
+- React Icons: https://react-icons.github.io/react-icons/
+- Font Awesome Icons: https://fontawesome.com/icons
+- Material-UI Icons: https://mui.com/material-ui/material-icons/
+
+JavaScript & ES6+
+-----------------
+- JavaScript Reference (MDN): https://developer.mozilla.org/en-US/docs/Web/JavaScript
+- Arrow Functions: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+- Destructuring Assignment: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment
+- Template Literals: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+- Async/Await: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+- Promises: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+- Array Methods (map, filter, etc.): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+- Optional Chaining (?.): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining
+- Nullish Coalescing (??): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing
+- W3Schools JavaScript Tutorial: https://www.w3schools.com/js/
+
+Testing
+-------
+- Jest Documentation: https://jestjs.io/docs/getting-started
+- Jest Matchers: https://jestjs.io/docs/expect
+- Jest Mock Functions: https://jestjs.io/docs/mock-functions
+- React Testing Library Queries: https://testing-library.com/docs/queries/about
+- Testing Library User Events: https://testing-library.com/docs/user-event/intro
+- @testing-library/jest-dom: https://github.com/testing-library/jest-dom
+
+PropTypes & Type Checking
+--------------------------
+- PropTypes Documentation: https://react.dev/reference/react/Component#static-proptypes
+- Prop Validation: https://legacy.reactjs.org/docs/typechecking-with-proptypes.html
+
+Build Tools & Development
+--------------------------
+- Create React App: https://create-react-app.dev/
+- npm Documentation: https://docs.npmjs.com/
+- package.json Reference: https://docs.npmjs.com/cli/v9/configuring-npm/package-json
+- Node.js Documentation: https://nodejs.org/docs/latest/api/
+
+Error Handling & Debugging
+---------------------------
+- Error Boundaries: https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary
+- Chrome DevTools: https://developer.chrome.com/docs/devtools/
+- React Developer Tools: https://react.dev/learn/react-developer-tools
+- Console API (MDN): https://developer.mozilla.org/en-US/docs/Web/API/Console
+
+Best Practices & Patterns
+--------------------------
+- React Design Patterns: https://react.dev/learn/thinking-in-react
+- Component Composition: https://react.dev/learn/passing-props-to-a-component
+- Lifting State Up: https://react.dev/learn/sharing-state-between-components
+- Code Splitting: https://react.dev/reference/react/lazy
+- Accessibility (a11y): https://react.dev/learn/accessibility
+- ARIA Labels: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA
+
+Date & Number Formatting
+-------------------------
+- Date Object (MDN): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date
+- toLocaleDateString: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString
+- Number Formatting: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+- Intl.NumberFormat: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat
+
+Browser APIs
+-------------
+- Window.localStorage: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+- History API: https://developer.mozilla.org/en-US/docs/Web/API/History_API
+- Location API: https://developer.mozilla.org/en-US/docs/Web/API/Location
+
+Additional Learning Resources
+------------------------------
+- W3Schools React Tutorial: https://www.w3schools.com/react/
+- FreeCodeCamp React Course: https://www.freecodecamp.org/learn/front-end-development-libraries/
+- React Patterns: https://reactpatterns.com/
+- JavaScript Info: https://javascript.info/
+- CSS-Tricks: https://css-tricks.com/

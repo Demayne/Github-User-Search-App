@@ -1,0 +1,36 @@
+/* client/src/components/UserSearch/UserSearch.css */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.search-input {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #444;
+  background-color: #2c3035;
+  color: #e0e0e0;
+  border-radius: 8px;
+  margin-right: 10px;
+  width: 350px;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.search-button {
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.search-button:hover {
+  background-color: #0056b3;
+}

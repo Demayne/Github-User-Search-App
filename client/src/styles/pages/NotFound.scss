@@ -1,0 +1,104 @@
+@import '../variables';
+
+.not-found-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70vh;
+  padding: var(--spacing-xl);
+  animation: fadeIn var(--transition-base);
+
+  .not-found-content {
+    text-align: center;
+    max-width: 600px;
+
+    .not-found-icon {
+      font-size: 6rem;
+      color: var(--text-muted);
+      opacity: 0.3;
+      margin-bottom: var(--spacing-lg);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .not-found-title {
+      font-size: clamp(4rem, 10vw, 8rem);
+      font-weight: 900;
+      margin: 0;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      margin-bottom: var(--spacing-md);
+    }
+
+    .not-found-subtitle {
+      font-size: clamp(1.5rem, 4vw, 2.5rem);
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-md);
+      font-weight: 700;
+    }
+
+    .not-found-text {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: var(--spacing-2xl);
+    }
+
+    .not-found-actions {
+      display: flex;
+      gap: var(--spacing-md);
+      justify-content: center;
+      flex-wrap: wrap;
+
+      .action-button {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--spacing-sm);
+        padding: var(--spacing-md) var(--spacing-xl);
+        border-radius: var(--radius-md);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all var(--transition-fast);
+        border: 2px solid transparent;
+
+        &.primary {
+          background: var(--accent-gradient);
+          color: white;
+
+          &:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg), var(--glow-blue);
+          }
+        }
+
+        &.secondary {
+          background: transparent;
+          border-color: var(--accent-primary);
+          color: var(--accent-primary);
+
+          &:hover {
+            background: var(--surface-elevated);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+          }
+        }
+
+        svg {
+          font-size: 1.2rem;
+        }
+      }
+    }
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}

@@ -1,0 +1,111 @@
+@import '../variables';
+
+.app-header {
+  background: var(--surface-color);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+  backdrop-filter: blur(10px);
+  animation: slideInFromTop var(--transition-base);
+
+  .header-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: var(--spacing-lg) var(--spacing-xl);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-lg);
+  }
+
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+  }
+
+  .back-button {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--surface-elevated);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+
+    svg {
+      font-size: 1rem;
+    }
+
+    &:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      transform: translateX(-2px);
+    }
+
+    @media (max-width: 768px) {
+      span {
+        display: none;
+      }
+      padding: var(--spacing-sm);
+    }
+  }
+
+  .app-title-link {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: transform var(--transition-fast);
+
+    &:hover {
+      transform: translateX(4px);
+      
+      .github-icon {
+        transform: rotate(360deg);
+        color: var(--accent-primary);
+      }
+    }
+  }
+
+  .github-icon {
+    font-size: 2.75rem;
+    color: var(--text-primary);
+    transition: all var(--transition-slow);
+    filter: drop-shadow(0 0 10px rgba(88, 166, 255, 0.3));
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 700;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.5px;
+  }
+
+  @media (max-width: 768px) {
+    .header-content {
+      padding: var(--spacing-md) var(--spacing-lg);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+    }
+
+    .github-icon {
+      font-size: 2.2rem;
+    }
+  }
+}

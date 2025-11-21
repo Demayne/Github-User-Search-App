@@ -1,0 +1,137 @@
+/* client/src/styles/_variables.scss */
+
+// Base font and size (these can be Sass variables as they are not theme-dependent)
+$font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+$base-font-size: 16px;
+
+// Define CSS custom properties for dark theme
+body.dark-theme {
+  --primary-color: #16213e;
+  --primary-color-hover: #202c4f; // Darker primary for hover
+  --background-color: #121212;
+  --surface-color: #1e1e1e;
+  --surface-color-darker: #151515; // Darker surface for elements like commit items
+  --text-color: #ffffff;
+  --text-secondary: #bdc3c7;
+  --border-color: #333333;
+  --shadow-color: rgba(0, 0, 0, 0.5);
+  --error-color: #dc3545;
+  --secondary-color: #1a1a2e;
+  --text-color-lighten: #e0e0e0; // Lighter text for hover effects
+}
+
+// Define CSS custom properties for light theme
+body.light-theme {
+  --primary-color: #3498db;
+  --primary-color-hover: #217dbb; // Darker primary for hover
+  --background-color: #f4f7f9;
+  --surface-color: #ffffff;
+  --surface-color-darker: #f0f0f0; // Darker surface for elements like commit items
+  --text-color: #2c3e50;
+  --text-secondary: #5a738e;
+  --border-color: #e0e0e0;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --error-color: #e74c3c;
+  --secondary-color: #ecf0f1;
+  --text-color-lighten: #1c2e40; // Darker text for hover effects
+}
+
+/* Enhanced Dark Theme Variables */
+:root {
+  /* Dark Theme Colors (Primary) */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #121212;
+  --bg-tertiary: #1a1a2e;
+  --surface-color: #1e1e1e;
+  --surface-elevated: #252525;
+  --surface-hover: #2a2a2a;
+  
+  /* Accent Colors */
+  --accent-primary: #58a6ff;
+  --accent-secondary: #16213e;
+  --accent-tertiary: #1a1a2e;
+  --accent-hover: #79c0ff;
+  --accent-gradient: linear-gradient(135deg, #58a6ff 0%, #a371f7 100%);
+  
+  /* Text Colors */
+  --text-primary: #ffffff;
+  --text-secondary: #c9d1d9;
+  --text-tertiary: #8b949e;
+  --text-muted: #6e7681;
+  
+  /* Border & Divider */
+  --border-color: #333333;
+  --border-light: #404040;
+  --divider-color: #30363d;
+  
+  /* Status Colors */
+  --success: #3fb950;
+  --warning: #d29922;
+  --error: #f85149;
+  --info: #58a6ff;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.7);
+  --shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.8);
+  --glow-blue: 0 0 20px rgba(88, 166, 255, 0.3);
+  --glow-purple: 0 0 20px rgba(163, 113, 247, 0.3);
+  
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  
+  /* Typography */
+  --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Z-index layers */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-popover: 600;
+  --z-tooltip: 700;
+}
+
+/* Light theme support (optional) */
+[data-theme='light'] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f8fa;
+  --bg-tertiary: #e1e4e8;
+  --surface-color: #ffffff;
+  --surface-elevated: #f6f8fa;
+  --surface-hover: #f0f0f0;
+  
+  --text-primary: #24292f;
+  --text-secondary: #57606a;
+  --text-tertiary: #6e7781;
+  --text-muted: #8c959f;
+  
+  --border-color: #d0d7de;
+  --border-light: #e5e5e5;
+  
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
